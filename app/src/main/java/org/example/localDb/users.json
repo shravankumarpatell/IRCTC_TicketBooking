@@ -1,0 +1,115 @@
+[
+  {
+    "name": "Aditya Verma",
+    "password": "12345",
+    "hashed_password": "$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW",
+    "user_id": "user-001-aditya",
+    "tickets_booked": [
+      {
+        "ticket_id": "tkt-001-abc",
+        "user_id": "user-001-aditya",
+        "source": "mumbai_central",
+        "destination": "new_delhi",
+        "date_of_travel": 1769356800000,
+        "train": {
+          "train_id": "mum_del_raj",
+          "train_no": "12951",
+          "seats": [
+            [1, 1, 0, 0, 1, 1],
+            [1, 1, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0],
+            [0, 0, 0, 0, 0, 0]
+          ],
+          "station_times": {
+            "mumbai_central": "2026-01-25T17:00:00",
+            "surat": "2026-01-25T19:50:00",
+            "vadodara": "2026-01-25T21:40:00",
+            "kota": "2026-01-26T03:00:00",
+            "new_delhi": "2026-01-26T08:30:00"
+          },
+          "stations": ["mumbai_central", "surat", "vadodara", "kota", "new_delhi"]
+        }
+      },
+      {
+        "ticket_id": "tkt-002-xyz",
+        "user_id": "user-001-aditya",
+        "source": "delhi_nzm",
+        "destination": "agra_cantt",
+        "date_of_travel": 1769491800000,
+        "train": {
+          "train_id": "gatiman_exp",
+          "train_no": "12050",
+          "seats": [[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0],[0,0,0,0,0,0]],
+          "station_times": {
+            "delhi_nzm": "2026-01-27T08:10:00",
+            "agra_cantt": "2026-01-27T09:50:00",
+            "gwalior": "2026-01-27T11:15:00",
+            "jhansi": "2026-01-27T12:35:00"
+          },
+          "stations": ["delhi_nzm", "agra_cantt", "gwalior", "jhansi"]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Sneha Kapoor",
+    "password": "12345",
+    "hashed_password": "$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW",
+    "user_id": "user-002-sneha",
+    "tickets_booked": []
+  },
+  {
+    "name": "Rajesh Kumar",
+    "password": "12345",
+    "hashed_password": "$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW",
+    "user_id": "user-003-rajesh",
+    "tickets_booked": [
+      {
+        "ticket_id": "tkt-003-mas",
+        "user_id": "user-003-rajesh",
+        "source": "chennai_central",
+        "destination": "bangalore_city",
+        "date_of_travel": 1769407200000,
+        "train": {
+          "train_id": "mas_sbc_shatabdi",
+          "train_no": "12007",
+          "seats": [[0,0,0,0,0,0],[0,0,0,0,0,0],[1,1,1,1,1,1],[0,0,0,0,0,0]],
+          "station_times": {
+            "chennai_central": "2026-01-26T06:00:00",
+            "katpadi": "2026-01-26T07:50:00",
+            "bangalore_city": "2026-01-26T10:50:00",
+            "mysore": "2026-01-26T13:00:00"
+          },
+          "stations": ["chennai_central", "katpadi", "bangalore_city", "mysore"]
+        }
+      }
+    ]
+  },
+  {
+    "name": "Priya Sharma",
+    "password": "12345",
+    "hashed_password": "$2a$10$MqonEcizso4Re9iFEMajHOIHCUd5O3Q.XZX779C50ZnC/Hb6mirwW",
+    "user_id": "user-004-priya",
+    "tickets_booked": [
+      {
+        "ticket_id": "tkt-004-pun",
+        "user_id": "user-004-priya",
+        "source": "pune",
+        "destination": "mumbai_csmt",
+        "date_of_travel": 1769411700000,
+        "train": {
+          "train_id": "deccan_queen",
+          "train_no": "12124",
+          "seats": [[1,0,0,0,0,1],[0,0,0,0,0,0],[0,0,1,0,0,0],[0,0,0,0,0,0]],
+          "station_times": {
+            "pune": "2026-01-26T07:15:00",
+            "lonavala": "2026-01-26T08:05:00",
+            "dadar": "2026-01-26T10:05:00",
+            "mumbai_csmt": "2026-01-26T10:25:00"
+          },
+          "stations": ["pune", "lonavala", "dadar", "mumbai_csmt"]
+        }
+      }
+    ]
+  }
+]

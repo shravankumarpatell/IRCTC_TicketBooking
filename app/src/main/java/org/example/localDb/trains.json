@@ -1,0 +1,115 @@
+[
+  {
+    "train_id": "mum_del_raj",
+    "train_no": "12951",
+    "seats": [
+      [1, 1, 0, 0, 1, 1],
+      [1, 1, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [1, 0, 1, 0, 1, 0]
+    ],
+    "station_times": {
+      "mumbai_central": "2026-01-25T17:00:00",
+      "surat": "2026-01-25T19:50:00",
+      "vadodara": "2026-01-25T21:40:00",
+      "kota": "2026-01-26T03:00:00",
+      "new_delhi": "2026-01-26T08:30:00"
+    },
+    "stations": [
+      "mumbai_central",
+      "surat",
+      "vadodara",
+      "kota",
+      "new_delhi"
+    ]
+  },
+  {
+    "train_id": "mas_sbc_shatabdi",
+    "train_no": "12007",
+    "seats": [
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [1, 1, 1, 1, 1, 1],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "chennai_central": "2026-01-26T06:00:00",
+      "katpadi": "2026-01-26T07:50:00",
+      "bangalore_city": "2026-01-26T10:50:00",
+      "mysore": "2026-01-26T13:00:00"
+    },
+    "stations": [
+      "chennai_central",
+      "katpadi",
+      "bangalore_city",
+      "mysore"
+    ]
+  },
+  {
+    "train_id": "deccan_queen",
+    "train_no": "12124",
+    "seats": [
+      [1, 0, 0, 0, 0, 1],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 1, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "pune": "2026-01-26T07:15:00",
+      "lonavala": "2026-01-26T08:05:00",
+      "dadar": "2026-01-26T10:05:00",
+      "mumbai_csmt": "2026-01-26T10:25:00"
+    },
+    "stations": [
+      "pune",
+      "lonavala",
+      "dadar",
+      "mumbai_csmt"
+    ]
+  },
+  {
+    "train_id": "gatiman_exp",
+    "train_no": "12050",
+    "seats": [
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "delhi_nzm": "2026-01-27T08:10:00",
+      "agra_cantt": "2026-01-27T09:50:00",
+      "gwalior": "2026-01-27T11:15:00",
+      "jhansi": "2026-01-27T12:35:00"
+    },
+    "stations": [
+      "delhi_nzm",
+      "agra_cantt",
+      "gwalior",
+      "jhansi"
+    ]
+  },
+  {
+    "train_id": "howrah_raj",
+    "train_no": "12301",
+    "seats": [
+      [1, 1, 1, 1, 1, 1],
+      [1, 1, 1, 1, 1, 1],
+      [0, 0, 0, 0, 0, 0],
+      [0, 0, 0, 0, 0, 0]
+    ],
+    "station_times": {
+      "howrah": "2026-01-27T16:50:00",
+      "dhanbad": "2026-01-27T20:00:00",
+      "kanpur": "2026-01-28T05:00:00",
+      "new_delhi": "2026-01-28T10:00:00"
+    },
+    "stations": [
+      "howrah",
+      "dhanbad",
+      "kanpur",
+      "new_delhi"
+    ]
+  }
+]
